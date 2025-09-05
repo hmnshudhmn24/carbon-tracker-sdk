@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "carbon-tracker-sdk"
+version = "0.1.0"
+description = "Estimate carbon emissions (CO2e) for cloud compute jobs (AWS, GCP, Azure)"
+authors = [ {name = "Your Name", email = "you@example.com"} ]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+
+[project.urls]
+"Homepage" = "https://github.com/yourname/carbon-tracker-sdk"
+
+[project.dependencies]
+pandas = "^2.0"
+pyyaml = "^6.0"
+streamlit = "^1.30"
+plotly = "^5.0"
+click = "^8.0"
+
+[tool.setuptools.packages.find]
+where = ["."]

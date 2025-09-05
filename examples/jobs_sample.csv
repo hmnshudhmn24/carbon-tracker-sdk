@@ -1,0 +1,2 @@
+provider,region,instance_type,vcpu,ram_gb,duration_seconds,utilization
+aws,us-east-1,m5.large,2,8,3600,0.7
